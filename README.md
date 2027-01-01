@@ -1,5 +1,7 @@
 # Dating App API
 
+**Live:** <https://dating-api-snowy.vercel.app/> — the deployed API; the root opens Swagger, where every route can be tried.
+
 A RESTful API built with ASP.NET Core for a dating application platform.
 
 ## Features
