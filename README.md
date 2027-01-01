@@ -2,6 +2,8 @@
 
 **Live:** <https://dating-api-snowy.vercel.app/> — the deployed API; the root opens Swagger, where every route can be tried.
 
+**Host:** Vercel (container), because the MonsterASP free plan has no site slots left. The database is SQLite inside the container, so it is reseeded on each cold start.
+
 A RESTful API built with ASP.NET Core for a dating application platform.
 
 ## Features
